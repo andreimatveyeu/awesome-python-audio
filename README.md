@@ -16,6 +16,7 @@ A curated list of Python tools, libraries, and resources for audio and music pro
 - [pyAudioProcessing](https://github.com/jsingh811/pyAudioProcessing): Audio feature extraction classification and segmentation
 - [SoundDevice](https://github.com/spatialaudio/python-sounddevice): Play and record audio with Python
 - [soundfile](https://github.com/bastibe/SoundFile): Read and write sound files using libsndfile
+- [sound_rs](https://github.com/Neksand/sound_rs): Play, stream, edit, record and write audio with compiled-in decoders and no ffmpeg
 - [torch-audiomentations](https://github.com/asteroid-team/torch-audiomentations): Fast GPU audio data augmentation for PyTorch
 - [torchaudio](https://github.com/pytorch/audio): Audio data manipulation and transformation powered by PyTorch
 - [wave](https://docs.python.org/3/library/wave.html): Read and write WAV files (Python standard library)
