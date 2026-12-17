@@ -11,6 +11,7 @@ PyDub,Manipulate audio with a simple and easy high level interface,Audio Process
 pyAudioProcessing,Audio feature extraction classification and segmentation,Audio Processing & I/O,,https://github.com/jsingh811/pyAudioProcessing
 SoundDevice,Play and record audio with Python,Audio Processing & I/O,,https://github.com/spatialaudio/python-sounddevice
 soundfile,Read and write sound files using libsndfile,Audio Processing & I/O,,https://github.com/bastibe/SoundFile
+sound_rs,"Play, stream, edit, record and write audio with compiled-in decoders and no ffmpeg",Audio Processing & I/O,,https://github.com/Neksand/sound_rs
 torch-audiomentations,Fast GPU audio data augmentation for PyTorch,Audio Processing & I/O,,https://github.com/asteroid-team/torch-audiomentations
 torchaudio,Audio data manipulation and transformation powered by PyTorch,Audio Processing & I/O,,https://github.com/pytorch/audio
 wave,Read and write WAV files (Python standard library),Audio Processing & I/O,,https://docs.python.org/3/library/wave.html
